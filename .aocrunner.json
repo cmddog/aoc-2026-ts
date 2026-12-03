@@ -19,30 +19,30 @@
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "3270",
         "attempts": [],
-        "time": null
+        "time": 0.038125
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "5431",
         "attempts": [],
-        "time": null
+        "time": 0.082083
       }
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "374",
         "attempts": [],
-        "time": null
+        "time": 0.596667
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "1920",
         "attempts": [],
-        "time": null
+        "time": 6.360291
       }
     },
     {
